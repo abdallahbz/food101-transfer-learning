@@ -1,0 +1,4 @@
+﻿,Top-1 (%),Top-5 (%),F1 macro (%),Paramètres entraînés,Temps d'entraînement (min)
+Transfer learning – backbone gelé,74.03,92.87,73.87,129381,9.01
+Transfer learning – fine-tuning,85.83,96.74,85.75,3828269,67.62
+From scratch (poids aléatoires),74.75,92.18,74.6,4136929,96.91

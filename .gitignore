@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Jupyter et outils de développement
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Données Food-101 téléchargées (environ 5 Go)
+/data/
+
+# Modèles et poids entraînés
+*.pth
+*.pt
+*.ckpt
+
+# Journaux et fichiers temporaires
+*.log
+.DS_Store
+Thumbs.db
